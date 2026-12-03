@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Which university is Velalar College of Engineering and Technology affiliated to?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 1,
+    "keyword": "Anna University"
+  },
+  {
+    "question": "From which academic year are Regulations 2025 applicable?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 1,
+    "keyword": "2025"
+  },
+  {
+    "question": "Who should a student apply to for revaluation of an answer paper?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 14,
+    "keyword": "Controller of Examinations"
+  },
+  {
+    "question": "How many credits is an 8 or 12 weeks SWAYAM course considered equivalent to?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 13,
+    "keyword": "3"
+  },
+  {
+    "question": "Who arranges for the revaluation of the answer paper?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 14,
+    "keyword": "COE"
+  },
+  {
+    "question": "What does OE stand for in the curriculum?",
+    "expected_source": "Regulations-2025-B.E.-B.Tech-–-Absolute-Grading.pdf",
+    "expected_page": 4,
+    "keyword": "Open Elective"
+  },
+  {
+    "question": "Who is the principal of the college?",
+    "expected_source": null,
+    "expected_page": null,
+    "keyword": "could not find"
+  },
+  {
+    "question": "What is the hostel mess fee per semester?",
+    "expected_source": null,
+    "expected_page": null,
+    "keyword": "could not find"
+  }
+]

@@ -1,0 +1,10 @@
+pymupdf
+fastembed
+faiss-cpu
+rank-bm25
+numpy
+streamlit
+groq
+ollama
+python-dotenv
+pytest
